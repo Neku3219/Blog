@@ -10,8 +10,11 @@
 
     // 캔버스를 화면 크기에 맞춘다
     function resize() {
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
+        // canvas.width = window.innerWidth;
+        // canvas.height = window.innerHeight;
+        canvas.width = window.screen.width + 200;
+        canvas.height = window.screen.height + 200;
+        //--------------------
         const cols = Math.floor(canvas.width / 20) + 1;
         ypos = Array.from({ length: cols }, (_, i) => ypos[i] || 0);
         ctx.fillStyle = '#000';
@@ -34,11 +37,10 @@
         });
     }
 
-    window.addEventListener('resize', resize);
+    //window.addEventListener('resize', resize);
+    //resize();
     resize();
-
     // '동작 줄이기'를 켠 사용자에게는 검은 배경만 보여준다
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        setInterval(matrix, 50);
-    }
+    //if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {setInterval(matrix, 50);}
+    setInterval(matrix, 50);
 })();
