@@ -1,0 +1,4 @@
+{%- comment -%} 글(post) 페이지에만 메인으로 돌아가는 버튼을 넣는다. 모양은 matrix.css의 .home-button {%- endcomment -%}
+{%- if page.layout == "post" -%}
+<a class="home-button" href="{{ "/" | relative_url }}" aria-label="메인으로 돌아가기" title="메인으로">≡</a>
+{%- endif -%}

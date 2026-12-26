@@ -33,7 +33,7 @@ body {
 
 /* 글이 잘 읽히도록 본문 뒤에 반투명 판을 깐다 */
 .page-content > .wrapper {
-    background-color: rgba(0, 0, 0, 0.82);
+    background-color: rgba(0, 0, 0, 0.75);
     border-radius: 8px;
     padding-top: 20px;
     padding-bottom: 20px;
@@ -66,4 +66,44 @@ code,
 .highlight span {
     color: inherit;
     background-color: transparent;
+}
+
+/* 글 페이지에서 메인으로 돌아가는 버튼 (_includes/header.html) */
+.home-button,
+.home-button:visited {
+    position: fixed; /* 스크롤해도 화면에 고정 */
+    top: 28px;
+    left: calc(50% + 444px); /* 화면 가운데 기준, 본문 바로 오른쪽 */
+    z-index: 10;
+    width: 50px;
+    height: 50px;
+    box-sizing: border-box;
+    border: 1px solid #0f0;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.85);
+    color: #0f0;
+    font-size: 30px;
+    line-height: 46px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.home-button:hover {
+    background-color: #0f0;
+    color: #000;
+    text-decoration: none;
+}
+
+/* 본문 오른쪽에 자리가 없는 좁은 화면에서는 작게 줄여 오른쪽 끝에 붙인다 */
+@media (max-width: 1050px) {
+    .home-button,
+    .home-button:visited {
+        top: 10px;
+        left: auto;
+        right: 10px;
+        width: 44px;
+        height: 44px;
+        font-size: 28px;
+        line-height: 40px;
+    }
 }

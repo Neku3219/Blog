@@ -1,0 +1,4 @@
+# 로컬에서 Jekyll을 실행하면 생기는 폴더
+_site/
+.jekyll-cache/
+.sass-cache/
