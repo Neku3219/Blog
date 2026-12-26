@@ -12,8 +12,8 @@
     function resize() {
         // canvas.width = window.innerWidth;
         // canvas.height = window.innerHeight;
-        canvas.width = window.screen.width + 200;
-        canvas.height = window.screen.height + 200;
+        canvas.width = window.screen.width * 1.35;
+        canvas.height = window.screen.height * 1.35;
         //--------------------
         const cols = Math.floor(canvas.width / 20) + 1;
         ypos = Array.from({ length: cols }, (_, i) => ypos[i] || 0);
