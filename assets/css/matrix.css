@@ -34,6 +34,7 @@ body {
 /* 글이 잘 읽히도록 본문 뒤에 반투명 판을 깐다 */
 .page-content > .wrapper {
     background-color: rgba(0, 0, 0, 0.75);
+    border: 1px solid #0f0; /* 글 영역의 경계를 보여 주는 테두리 */
     border-radius: 8px;
     padding-top: 20px;
     padding-bottom: 20px;
